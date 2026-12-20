@@ -6,7 +6,7 @@ resource "aws_db_instance" "rds" {
   engine_version         = "8.0"
   instance_class         = "db.t3.micro"
   multi_az               = false
-  db_name                = "mydb"
+  db_name                = "test"
   username               = "admin"
   password               = "divya123456789"
   skip_final_snapshot    = true
